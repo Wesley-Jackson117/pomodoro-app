@@ -20,9 +20,9 @@ body {
   background: radial-gradient(circle at 20% 15%, rgba(89, 183, 139, 0.45), rgba(33, 83, 69, 0.95) 65%),
               linear-gradient(120deg, #0d2b21 0%, #1f5f4d 45%, #124c3b 100%);
   background-attachment: fixed;
-  transition: background 0.4s ease;
   overflow-y: auto;
-  scroll-behavior: smooth;
+  /* immediate scroll behavior for natural feel */
+  scroll-behavior: auto;
 }
 
 html, body {
